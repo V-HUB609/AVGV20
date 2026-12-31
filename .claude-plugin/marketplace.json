@@ -1,0 +1,12 @@
+{
+  "name": "avgv20",
+  "description": "Skills for getting more out of Claude.",
+  "owner": { "name": "V-HUB609" },
+  "plugins": [
+    {
+      "name": "power-user",
+      "source": "./plugins/power-user",
+      "description": "Turn rough asks into strong prompts, keep a prompt library, and review it weekly."
+    }
+  ]
+}
